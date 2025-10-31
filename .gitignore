@@ -1,0 +1,59 @@
+# Python bytecode and caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+dlenv/
+trafficli/venv/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+coverage.xml
+
+# Logs
+*.log
+trafficli/voice_system.log
+trafficli/detection_log.txt
+
+# Media outputs (generated)
+*.mp3
+*.wav
+OCR/camera_frames/
+
+# Model weights and large binaries
+*.pt
+*.onnx
+*.weights
+object_detection/YOLOv3/*.weights
+object_detection/YOLOv3/*.onnx
+object_detection/YOLOv3/*.pt
+
+# Project-specific outputs
+ocr_output.txt
+OCR/output.txt
+OCR/processed_messages.txt
+OCR/llm_processed_messages.txt
+
+# Ultralytics/YOLO cache
+runs/
